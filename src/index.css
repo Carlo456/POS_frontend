@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #0a0612;
+  --color-accent-purple: #7c1fd4;
+  --color-accent-teal: #1b7fa8;
+}
+
+@utility bg-app {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, #2a1a5e 0%, transparent 70%),
+    var(--color-bg-base);
+}
